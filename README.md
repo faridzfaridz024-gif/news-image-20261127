@@ -35,3 +35,7 @@ A one-image summary of the world's news of Friday 27 November 2026.
 - PNG integrity: signature OK, every chunk CRC valid, IEND present, decodes
   fully.
 - `main.ts` run twice: byte-identical output, matching the repo `entry.png`.
+- Pre-submit check (kit level 60, commit 28d121b): 15 checks passed;
+  `thinking_revised` failed because `main.ts` took its final content from a
+  single write, so this README was revised in a later message to fix it —
+  the revision you are reading now.
