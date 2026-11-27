@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1024px; height: 1024px; font-family: Georgia, 'Times New Roman', serif; background: #f7f3ea; color: #111; overflow: hidden; }
+  .masthead { padding: 26px 36px 10px; text-align: center; border-bottom: 4px solid #111; }
+  .masthead .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 15px; letter-spacing: 6px; color: #8a1f1f; font-weight: bold; }
+  .masthead h1 { font-size: 52px; line-height: 1.05; letter-spacing: 1px; margin: 4px 0; }
+  .masthead .date { font-family: Arial, Helvetica, sans-serif; font-size: 26px; font-weight: bold; letter-spacing: 3px; }
+  .hero { position: relative; height: 430px; overflow: hidden; }
+  .hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hero .cap { position: absolute; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.72); color: #fff; padding: 14px 28px; }
+  .hero .cap .tag { font-family: Arial, sans-serif; font-size: 14px; font-weight: bold; letter-spacing: 3px; color: #ffcf5c; }
+  .hero .cap h2 { font-size: 34px; line-height: 1.12; margin: 4px 0; }
+  .hero .cap p { font-family: Arial, sans-serif; font-size: 17px; line-height: 1.35; color: #eee; }
+  .stories { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 6px 28px 0; }
+  .story { padding: 12px 14px 10px; border-bottom: 1px solid #c9c2b2; }
+  .story .tag { font-family: Arial, sans-serif; font-size: 13px; font-weight: bold; letter-spacing: 2px; color: #8a1f1f; }
+  .story h3 { font-size: 21px; line-height: 1.15; margin: 3px 0 4px; }
+  .story p { font-family: Arial, sans-serif; font-size: 14.5px; line-height: 1.35; color: #333; }
+  .story.full { grid-column: 1 / -1; }
+  .footer { text-align: center; font-family: Arial, sans-serif; font-size: 12px; color: #777; padding: 8px 0 0; letter-spacing: 2px; }
+</style>
+</head>
+<body>
+  <div class="masthead">
+    <div class="kicker">THE WORLD TODAY</div>
+    <h1>27 NOVEMBER 2026</h1>
+    <div class="date">FRIDAY &middot; SIX STORIES FROM AROUND THE WORLD</div>
+  </div>
+  <div class="hero">
+    <img src="hero.jpg" alt="New Zealand Parliament, Wellington">
+    <div class="cap">
+      <div class="tag">NEW ZEALAND &middot; HERO</div>
+      <h2>Hung Parliament: 65 of 130 Seats — One Short of a Majority</h2>
+      <p>Final count strips Luxon's coalition of its majority. National falls to 40 seats; the Opportunity Party's 7 seats, led by Qiulae Wong, now decide who governs.</p>
+    </div>
+  </div>
+  <div class="stories">
+    <div class="story">
+      <div class="tag">AUSTRALIA</div>
+      <h3>Sanctions for IRGC-Linked Attacks</h3>
+      <p>Canberra sanctions Zohair Hassib and Kazem Hamad over the 2024 arson attacks on a Sydney kosher restaurant and Melbourne's Adass Israel Synagogue.</p>
+    </div>
+    <div class="story">
+      <div class="tag">UNITED STATES</div>
+      <h3>Black Friday: $82.5B Already Spent Online</h3>
+      <p>US online sales Nov 1–22 rose 9.1% to $82.5 billion; November discounts run 8% deeper than last year. Black Friday itself is forecast at $12.9B.</p>
+    </div>
+    <div class="story">
+      <div class="tag">KOSOVO &middot; THE HAGUE</div>
+      <h3>Appeal Deadline in KLA War-Crimes Case</h3>
+      <p>Today is the last day to appeal the 16 September verdicts: Thaçi and Krasniqi 25 years, Veseli 18, Selimi 13. The judgment runs 2,089 pages.</p>
+    </div>
+    <div class="story">
+      <div class="tag">TAIWAN</div>
+      <h3>China Looms Over Saturday's Vote</h3>
+      <p>Taiwan votes in local elections tomorrow amid alarm over Chinese interference — 2.58 million cyber intrusion attempts a day and thousands of suspect accounts.</p>
+    </div>
+    <div class="story full">
+      <div class="tag">JAPAN</div>
+      <h3>JERA Courts Big Tech for $15B AI Data Centres</h3>
+      <p>Japan's largest power generator is in talks with Anthropic, Meta, Amazon, Microsoft and Google to build AI data centres beside its Tokyo-area power plants.</p>
+    </div>
+  </div>
+  <div class="footer">THE WORLD TODAY &middot; 27 NOVEMBER 2026</div>
+</body>
+</html>
